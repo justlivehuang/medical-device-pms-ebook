@@ -4,6 +4,7 @@
 @media(max-width:900px){#menu{display:block}#rail{display:none;top:60px;box-shadow:5px 8px 18px #17334824}#rail.show{display:block}main{margin:0}header{font-size:15px;gap:.6em}header b{display:none}input{flex:1}body{font-size:16px}article{padding:1.2em 5%}table{font-size:.83em}td,th{padding:.35em}h1{font-size:1.65em}}
 @page{size:A4;margin:17mm 18mm 19mm;@bottom-center{content:counter(page);font-size:10pt}}
 @media print{header,#rail,#matches,footer,button,.web,article:not(#cases) a[href^="#lesson"],#skill{display:none!important}body,main{margin:0;background:white;font-size:11pt;line-height:1.58}article{padding:0;max-width:none;break-before:page;border:0!important}#ch0>p:first-child,#ch0 hr{break-after:page}#ch0>p:first-child img{max-height:250mm;box-shadow:none;margin:auto}#ch0 h1{margin-top:78mm}img{max-height:235mm}h1,h2,h3,h4,tr,img,blockquote,details{break-inside:avoid}h1,h2,h3,h4,p:has(>strong:only-child){break-after:avoid}h2{margin-top:1em}details::details-content{content-visibility:visible}*{print-color-adjust:exact}#appC h2:last-of-type{break-before:page}a{text-decoration:none}}
+figure.opener{margin:1.2em 0 1.5em;background:#eaf2ed;break-inside:avoid;border-radius:10px;overflow:hidden}figure.opener img{width:100%;margin:0}figure.opener figcaption{padding:.7em 1.1em;font-weight:600;color:#114e50;line-height:1.65}figure.opener strong{color:#984720;margin-right:.65em} @media print{figure.opener img{max-height:99mm;object-fit:contain}figure.opener{margin:0 0 1em}figure.opener figcaption{font-size:11pt}}
 </style></head><body>
 <header><button id="menu" aria-controls="rail" aria-expanded="false">目錄</button><b>醫療器材上市後監督　／　黃彥博</b><input type="search" id="query" aria-label="全文搜尋" placeholder="搜尋標題、內文、條號"><a href="#skill">AI Skill</a><a download href="medical-device-pms.pdf">PDF ↓</a></header>
 <div id="matches" aria-live="polite"></div><nav id="rail" aria-label="書籍目錄"><a href="#ch0">書前與前言</a><a href="#source-notice">官方資料引用與著作權聲明</a><a href="#ch1">01 產品與責任</a><a href="#ch2">02 真實世界回饋</a><a href="#ch3">03 客服訪談</a><a href="#ch4">04 通報</a><a href="#ch5">05 監視</a><a href="#ch6">06 CAPA</a><a href="#ch7">07 回收</a><a href="#ch8">08 改版</a><a href="#ch9">09 跨市場</a><a href="#ch10">10 綜合實戰</a><a href="#appA">附錄 A｜讓 AI 和你一起讀</a><a href="#appB">附錄 B｜術語、法域與表單索引</a><a href="#appC">附錄 C｜可列印的十五分鐘工作坊</a><a href="#cases">案例庫</a><a href="#skill">下載技能包</a></nav>
@@ -21,6 +22,8 @@
 本書所用的 TFDA 開放資料，由衛生福利部食品藥物管理署提供，資料名稱、版本或發布日期及原始連結詳列於各章引文與來源表。依該署<a href="https://www.fda.gov.tw/tc/opendata.aspx">政府網站資料開放宣告</a>，適用開放授權的資料依<a href="https://data.gov.tw/license">政府資料開放授權條款－第 1 版</a>釋出，使用者得在遵守條款的前提下利用。個別標示使用條件的素材與第三方著作，依各自的權利聲明辦理。</p>
 <p><strong>美國食品藥物管理局（FDA）網站資料</strong><br />
 依美國食品藥物管理局（U.S. Food and Drug Administration）公布的 <a href="https://www.fda.gov/about-fda/about-website/website-policies">Website Policies</a>，除另有標示外，該局網站上的文字與圖像屬於公共領域。本書標明所引文件的名稱、版本及來源，並以「編者試譯」區分編者提供的繁體中文譯文與官方譯文。</p>
+<p><strong>章首導讀圖</strong><br />
+各章導讀圖參照封面角色，以生成式 AI 製作，呈現教學模擬情境。圖中人物、設備與包裝均為示意，實際產品資訊請以正文引用的官方文件為準。</p>
 <p><strong>本書編著與其他素材</strong><br />
 本書的教學解說、情境對話、練習與編者試譯由編者為教學目的編寫。引用機關資料不代表該機關審定或推薦本書。上述開放條件僅適用於相應的原始資料。本書的原創內容、ISO／IEC 等標準及其他第三方素材，各依其適用的著作權與授權條件使用。</p>
 <hr />
@@ -33,6 +36,7 @@
 <p><strong>自己讀時</strong>，先讀每章開頭的原文，圈出「誰」和「在什麼情況下」。讀到練習，先蓋住解析。翻到下一章前，替那張紙補上一筆你現在知道該問的事。</p>
 <p><strong>想找 AI 陪練時</strong>，可以這樣開口。「請扮演病房來電的護理師。一次只回答我問的一件事。等我整理完紀錄，再換成老師，問我哪一句是觀察，哪一句是推測。」</p>
 <p>病房、貼片與後續數字是教學模擬。第一章另有一段我和賴忠裕教授陪學生規劃工作的真實經驗。讀到那裡，請把自己的課表也拿出來。你可以從今天開始，想想畢業時希望能向第一位主管說清楚哪一件自己做過的事。</p></article><article id="ch1"><h1>第一章｜我們的醫療器材終於上市了！</h1>
+<figure class="opener"><img alt="法規專員和實習生比對托盤上兩片外形相似的感測器，旁邊有運動手錶與心電監視器。" src="fig-ch01.png" /><figcaption><strong>讀圖</strong>　兩片感測器看起來一樣，你會從包裝上的哪一句話判斷它們各自的用途？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson1">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E001 · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106">醫療器材管理法</a> 第 3 條｜公布日期：民國 109 年 01 月 15 日｜PDF 1</strong></p>
@@ -632,6 +636,7 @@ Electrocardiograph<br />
 前項輔具係指協助身心障礙者改善或維護身體功能、構造，促進活動及參與，或便利其照顧者照顧之裝置、設備、儀器及軟體等產品。</p>
 </blockquote>
 <p>一起讀｜圈出產品形式、作用方式和主要功能。輔具另讀第三、四項的申請條件。</p></details></article><article id="ch2"><h1>第二章｜走出實驗室，進入真實世界</h1>
+<figure class="opener"><img alt="法規專員和分析人員比對螢幕上兩組長條圖與桌上的回饋紀錄。" src="fig-ch02.png" /><figcaption><strong>讀圖</strong>　這季收到更多回報，每千次使用的回報件數卻下降了。你想先查哪兩個數字？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson2">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E027 · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030125">醫療器材安全監視管理辦法</a> 第 2 條｜發布日期：民國 110 年 04 月 28 日｜PDF 1</strong></p>
@@ -760,6 +765,7 @@ Electrocardiograph<br />
 </blockquote>
 <p>編者試譯｜這些通報資料不供評估不良事件發生率、其隨時間的變化，或比較不同器材的不良事件發生率。</p>
 <p>一起讀｜MAUDE 適合找線索。</p></details></article><article id="ch3"><h1>第三章｜客服部每天都在忙些什麼？</h1>
+<figure class="opener"><img alt="法規專員戴著耳機接聽電話，桌上放著貼片與包裝，她正寫下來電內容。" src="fig-ch03.png" /><figcaption><strong>讀圖</strong>　護理師說「這次好像晚了幾分鐘」。你會怎麼追問，讓工程師能重現當時的情況？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson3">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E033 · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030116">醫療器材品質管理系統準則</a> 第 3 條第 2、4 款｜發布日期：民國 110 年 04 月 14 日，110-05-01 施行｜PDF 1</strong></p>
@@ -955,6 +961,7 @@ Electrocardiograph<br />
 〔以下略〕</p>
 </blockquote>
 <p>一起讀｜圈出「口頭」與「不滿」。再看第四款如何將多次經驗連在一起。</p></details></article><article id="ch4"><h1>第四章｜一通來自醫院的電話</h1>
+<figure class="opener"><img alt="護理師指向中央站心電畫面，法規專員手持電話聆聽，牆上另有一座時鐘。" src="fig-ch04.png" /><figcaption><strong>讀圖</strong>　螢幕、牆上時鐘和通話紀錄各有一個時間。哪個能說明醫院和廠商何時得知事件？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson4">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E035 · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030124">醫療器材嚴重不良事件通報辦法</a> 第 2 條｜發布日期：民國 110 年 04 月 28 日，110-05-01 施行｜PDF 1</strong></p>
@@ -1309,6 +1316,7 @@ Electrocardiograph<br />
 <p>醫療器材許可證所有人或登錄者為第三條之通報，應於發現第二條事件之日起十五日內完成。</p>
 </blockquote>
 <p>一起讀｜業者另記自己的發現日。</p></details></article><article id="ch5"><h1>第五章｜如何為上市後的產品做健康檢查？</h1>
+<figure class="opener"><img alt="治療師陪伴穿戴下肢動力外骨骼的使用者在平行桿間練習，法規專員在旁記錄。" src="fig-ch05.png" /><figcaption><strong>讀圖</strong>　治療師伸手扶了一下。要分辨這是例行協助，還是一次意外失衡，你會記下什麼？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson5">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E048 · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106">醫療器材管理法</a> 第 47 條｜公布日期：民國 109 年 01 月 15 日，110-05-01 施行｜PDF 9</strong></p>
@@ -1556,6 +1564,7 @@ Electrocardiograph<br />
 前二項計畫書，應載明之項目如附件一。</p>
 </blockquote>
 <p>一起讀｜第一款留存備查，第二款先送審，變更也需審核。</p></details></article><article id="ch6"><h1>第六章｜工程師的偵探日常</h1>
+<figure class="opener"><img alt="工程師在測試台檢查模擬器與連線，法規專員觀察心電畫面。" src="fig-ch06.png" /><figcaption><strong>讀圖</strong>　要驗證警訊延遲是否和重新連線有關，你會改變哪一個條件，又有哪些條件要保持一致？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson6">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E060 · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030116">醫療器材品質管理系統準則</a> 第 75 條｜發布日期：民國 110 年 04 月 14 日，110-05-01 施行｜PDF 16</strong></p>
@@ -1768,6 +1777,7 @@ Electrocardiograph<br />
 製造業者應就所為不符合事項調查及矯正措施之實施結果，製作紀錄並保存。</p>
 </blockquote>
 <p>一起讀｜圈出發生原因、實施結果與有效性。</p></details></article><article id="ch7"><h1>第七章｜當產品需要回家一趟</h1>
+<figure class="opener"><img alt="法規專員與物流人員在庫房核對紙箱標籤、掃描紀錄與清單。" src="fig-ch07.png" /><figcaption><strong>讀圖</strong>　庫房已掃過條碼，醫院也填了退貨單。還要看到哪一張紀錄，才能把產品算進實收量？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson7">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E065 · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106">醫療器材管理法</a> 第 58 條｜公布日期：民國 109 年 01 月 15 日，110-05-01 施行｜PDF 11</strong></p>
@@ -2191,6 +2201,7 @@ Electrocardiograph<br />
 第一項應回收之醫療器材，其分級、回收作業方式、處理方法及其他應遵行事項之辦法，由中央主管機關定之。</p>
 </blockquote>
 <p>一起讀｜先確認應回收的法定事由及應即通知的對象。</p></details></article><article id="ch8"><h1>第八章｜讓下一代產品變得更好</h1>
+<figure class="opener"><img alt="護理師指著監視器上的波形，法規專員記錄操作過程。" src="fig-ch08.png" /><figcaption><strong>讀圖</strong>　畫面同時出現即時波形與補傳資料。你會設計什麼任務，確認交班的護理師能分辨兩者？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson8">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E083 · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030116">醫療器材品質管理系統準則</a> 第 39 條｜發布日期：民國 110 年 04 月 14 日，110-05-01 施行｜PDF 8–9</strong></p>
@@ -2335,6 +2346,7 @@ Electrocardiograph<br />
 變更結果、審查及相關之必要措施，應製作紀錄並保存。</p>
 </blockquote>
 <p>一起讀｜變更前就要檢視對已交貨產品的影響。</p></details></article><article id="ch9"><h1>第九章｜同一台醫療器材的世界旅行</h1>
+<figure class="opener"><img alt="法規專員和不同地區的同事進行視訊會議，桌上分放各市場的文件。" src="fig-ch09.png" /><figcaption><strong>讀圖</strong>　海外同事說「MDR 已經處理了」。你會先問哪三個問題，確認各地還有哪些工作？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson9">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E035 · <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030124">醫療器材嚴重不良事件通報辦法</a> 第 2 條｜發布日期：民國 110 年 04 月 28 日，110-05-01 施行｜PDF 1</strong></p>
@@ -2566,6 +2578,7 @@ Electrocardiograph<br />
 </blockquote>
 <p>編者試譯｜製造商收到或知悉合理顯示上市器材可能造成或促成死亡或重傷，或故障若再發，該器材或相似器材很可能造成或促成死亡或重傷的資訊，應於該日後三十個日曆日內報 FDA。</p>
 <p>一起讀｜死亡、嚴重傷害與符合條件的故障分開判斷。</p></details></article><article id="ch10"><h1>第十章｜從第一台產品到下一代醫療器材</h1>
+<figure class="opener"><img alt="法規專員帶新同事比對無菌包裝的產品標籤與紙本回收公告。" src="fig-ch10.png" /><figcaption><strong>讀圖</strong>　庫房找到一件同名產品。你會帶新同事核對哪些識別資料，確認它是否在回收範圍內？</figcaption></figure>
 <h2>本章原文選讀</h2>
 <p><a href="#lesson10">已讀過原文？直接進入案例 →</a></p>
 <p><strong>E096 · <a href="https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639317431418142142&amp;type=1">衛生福利部食品藥物管理署｜艾德凡尼胰管支架系統回收訊息</a> 衛授食字第1151610607號，頁 1｜115-12-02 發布</strong></p>
